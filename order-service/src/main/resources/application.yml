@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: order-service
+  r2dbc:
+    url: r2dbc:mariadb://127.0.0.1:3306/order-service
+    username: spring
+    password: qwerty
+server:
+  port: 0
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
